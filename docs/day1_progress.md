@@ -113,3 +113,39 @@ Initial tables:
 - pricing
 - sales
 - inventory
+
+# Day 4 Progress
+
+## MySQL Database Setup
+
+Database:
+pricepilot_db
+
+## Tables Created
+
+1. products
+2. stores
+3. pricing
+4. sales
+5. inventory
+
+## Relationships
+
+- Products → Pricing
+- Products → Sales
+- Products → Inventory
+- Stores → Pricing
+- Stores → Sales
+- Stores → Inventory
+
+## Status
+
+- MySQL database created
+- Tables created successfully
+- Foreign keys configured
+- Database schema documented
+
+## Next Step
+
+Connect the Python backend to MySQL and load the required
+processed dataset records.
