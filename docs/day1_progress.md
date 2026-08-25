@@ -149,3 +149,66 @@ pricepilot_db
 
 Connect the Python backend to MySQL and load the required
 processed dataset records.
+
+# Day 5 Progress
+
+## MySQL-Python Integration
+
+- Installed mysql-connector-python
+- Created MySQL database connection module
+- Connected Python to pricepilot_db
+- Tested database connection
+- Verified database tables from Python
+
+## Database
+
+Database: pricepilot_db
+
+Tables:
+- products
+- stores
+- pricing
+- sales
+- inventory
+
+## Status
+
+Python-to-MySQL connection: Completed
+
+## Next Step
+
+Load the processed dataset into the appropriate database tables.
+
+# Day 6 Progress
+
+## Backend Setup
+
+- Installed FastAPI
+- Installed Uvicorn
+- Created FastAPI application
+- Created root API endpoint
+- Created health-check endpoint
+- Created database health-check endpoint
+
+## APIs
+
+### GET /
+Returns the PricePilot AI API welcome message.
+
+### GET /api/health
+Checks whether the backend service is running.
+
+### GET /api/database
+Checks the connection between FastAPI and MySQL.
+
+## Database
+
+Database: pricepilot_db
+
+Status:
+- Python → MySQL connection: Working
+- FastAPI → MySQL connection: Working
+
+## Next Step
+
+Create APIs for products, pricing, sales and inventory data.
